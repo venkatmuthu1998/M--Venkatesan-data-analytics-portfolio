@@ -25,27 +25,40 @@ and clear reporting.
     SAP WM.
 -   Currently seeking opportunities as a **Data Analyst**.
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
-  -----------------------------------------------------------------------
-  Area                                            Skills
-  ----------------------------------- -----------------------------------
-  Programming & Analysis              Python, Pandas, NumPy, EDA, Jupyter
-                                      Notebook
+### Data Analysis
+- Python, Pandas, NumPy
+- SQL and Exploratory Data Analysis (EDA)
+- Data cleaning, data validation, and data reconciliation
+- Advanced Excel: PivotTables, XLOOKUP
 
-  Data Science & Machine Learning     Scikit-learn, Machine Learning,
-                                      Data Cleaning, Data Validation
+### Data Visualization & Business Intelligence
+- Power BI
+- Plotly
+- Streamlit
+- MIS reporting and dashboard development
 
-  Databases                           SQL, PostgreSQL, MongoDB
+### Databases
+- PostgreSQL
+- MongoDB
 
-  BI & Visualization                  Power BI, Plotly, Streamlit,
-                                      Advanced Excel, MIS Reporting
+### Machine Learning
+- Scikit-learn
+- Classification and regression
+- Predictive modelling
 
-  Operations                          e-NAM Operations, SAP SD, SAP WM,
-                                      Inventory Management
+### Tools & Development
+- Jupyter Notebook
+- Git and GitHub
+- YouTube Data API
 
-  Tools & APIs                        Git, GitHub, YouTube Data API
-  -----------------------------------------------------------------------
+### Business & Operations
+- e-NAM market operations
+- SAP SD and SAP WM
+- Inventory management
+- FIFO and Kanban
+- Production control and logistics
 
 ## 💼 Work Experience
 
