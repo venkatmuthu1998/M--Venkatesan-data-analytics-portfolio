@@ -28,7 +28,7 @@ and clear reporting.
 ## 🛠️ Skills
 
   -----------------------------------------------------------------------
-  Area                                Skills
+  Area                                            Skills
   ----------------------------------- -----------------------------------
   Programming & Analysis              Python, Pandas, NumPy, EDA, Jupyter
                                       Notebook
